@@ -9,13 +9,13 @@
 
 hyprlandPlugins.mkHyprlandPlugin (finalAttrs: {
   pluginName = "hymission";
-  version = "0.12.1-v0.57.0";
+  version = "0.13.0-v0.57.2";
 
   src = fetchFromGitHub {
     owner = "gfhdhytghd";
     repo = "hymission";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-y3tu1fEDlEDQRlvtr3vcZnE+RJRU2DuGDHr+GoZ7QxI=";
+    hash = "sha256-ZOf1cc6sBXpSYudwU71k9vfs8UfO/AbtxtISJxeJT28=";
   };
 
   nativeBuildInputs = [
