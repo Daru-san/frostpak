@@ -24,16 +24,16 @@
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "oculante-unstable";
 
-  version = "1.0.0-rc.3";
+  version = "1.0.0-rc.4";
 
   src = fetchFromGitHub {
     owner = "woelper";
     repo = "oculante";
     tag = finalAttrs.version;
-    hash = "sha256-4U0wT31po9j0/4RNkIrl9qD86OH+hYo6bvLFxSvHbMA=";
+    hash = "sha256-5wIflxYOeoCKnnaP025Yy3wIWZ1uAFVUXg9Ay7jG9Xk=";
   };
 
-  cargoHash = "sha256-87XqliR10emcKqWIlkvrqxOK9e/Hnm7/swMGcT8+N18=";
+  cargoHash = "sha256-UFL0k+ih21ZNpcOMAq64iuYd4kot7yzYm3FQpy4YJL8=";
 
   env.SHADERC_LIB_DIR = "${lib.getLib shaderc}/lib";
 
