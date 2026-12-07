@@ -14,17 +14,17 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "starrydex";
-  version = "0.4.0";
+  version = "0.4.1";
   __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "mariinkys";
     repo = "starrydex";
     tag = finalAttrs.version;
-    hash = "sha256-ul2KY5NC+coC4jfCw8uZKy3tbHFSVoI0DgdileVkMb8=";
+    hash = "sha256-sSl81+dgenpvtB52MO73KUCwkyBZk2WXabYcTJCOZzs=";
   };
 
-  cargoHash = "sha256-DNzFFIZO6INi3heSbLEKguqn6CZUQQrC66EEK1giEdo=";
+  cargoHash = "sha256-tglRSdwI99MFnN6mgV6pmsmch9RHoebOgpM8n3P3m4E=";
 
   nativeBuildInputs = [
     pkg-config
