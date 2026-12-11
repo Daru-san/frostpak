@@ -9,7 +9,7 @@
 | `index-fm` | 4.0.2 | Multi-platform file manager | <https://github.com/KDE/index-fm> | BSD-2-Clause, CC0-1.0 |
 | `jotoba-tui` | 1.1.0 | Japanese dictionary TUI — word, kanji, and sentence search powered by the Jotoba API | <https://github.com/kurojs/jotoba-tui> | free |
 | `oculante-unstable` | 1.0.0-rc.4 | Minimalistic crossplatform image viewer written in Rust | <https://github.com/woelper/oculante> | MIT |
-| `pixelkit` | 0.4.2 | A lightweight native Linux color picker and screen ruler, inspired by Microsoft PowerToys and built in Rust for Wayland and X11 | <https://github.com/Kuucheen/PixelKit> | Apache-2.0, MIT |
+| `pixelkit` | 0.5.0 | A lightweight native Linux color picker and screen ruler, inspired by Microsoft PowerToys and built in Rust for Wayland and X11 | <https://github.com/Kuucheen/PixelKit> | Apache-2.0, MIT |
 | `starrydex` | 0.4.1 | A Pokédex application for the COSMIC™ desktop | <https://github.com/mariinkys/starrydex> | GPL-3.0-only |
 | `tanuki3ds` | 0.5.1 | 3DS Emulator | <https://github.com/burhanr13/Tanuki3DS> | GPL-3.0-only |
 | `tuidict` | 0.2.1 | TUI dictionary with support for multiple language pairs from FreeDict | <https://github.com/404Simon/tuidict> | MIT |
