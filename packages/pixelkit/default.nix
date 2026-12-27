@@ -14,17 +14,17 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "pixelkit";
-  version = "0.4.2";
+  version = "0.6.1";
   __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "Kuucheen";
     repo = "PixelKit";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-hskSTn3Rs20CxY8Dj6AZHqesxK12lMAVyWVORkfu2zY=";
+    hash = "sha256-rmY+52GH13m+gavYXs258asWS1x3gu+QQX3s9T4lH/w=";
   };
 
-  cargoHash = "sha256-u8S1qSQHmWXpo259XyOC0Qclv3fGECOQUTeMXNqtshU=";
+  cargoHash = "sha256-yDFiHtFTmdIo2egQ6A8K7JIefm30KLVsUmciyeaBzq4=";
 
   nativeBuildInputs = [
     pkg-config
